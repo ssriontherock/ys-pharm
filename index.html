@@ -31,6 +31,8 @@
     ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 4px; }
   </style>
 </head>
+  <link rel="icon" type="image/png" href="icon.png" />
+  <link rel="apple-touch-icon" href="icon.png" />
 <body>
   <div id="root"></div>
 
@@ -44,14 +46,9 @@
       background_color: "#003876",
       theme_color: "#003876",
       icons: [{
-        src: "data:image/svg+xml;charset=utf-8," + encodeURIComponent(`
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-            <rect width="512" height="512" rx="110" fill="#003876"/>
-            <text x="50%" y="52%" dominant-baseline="middle" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-weight="bold" font-size="95">학점계산기</text>
-          </svg>
-        `),
+        src: "icon.png",
         sizes: "512x512",
-        type: "image/svg+xml"
+        type: "image/png"
       }]
     };
     const blob = new Blob([JSON.stringify(manifest)], {type: 'application/json'});
