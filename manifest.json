@@ -1,0 +1,17 @@
+{
+  "name": "연세약학 23학번 학점·졸업 관리",
+  "short_name": "학점계산기",
+  "start_url": "/ys-pharm/",
+  "scope": "/ys-pharm/",
+  "display": "standalone",
+  "background_color": "#003876",
+  "theme_color": "#003876",
+  "icons": [
+    {
+      "src": "/ys-pharm/icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
